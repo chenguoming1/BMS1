@@ -1,0 +1,6 @@
+{
+  "name": "Barber Management System",
+  "description": "An elegant, comprehensive barber management system for customer bookings, staff schedules, and daily dynamic earnings tracking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
